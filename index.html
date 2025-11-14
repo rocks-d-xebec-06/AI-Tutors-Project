@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Tutors | Learn Smarter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>AI Tutors</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#join">Join Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h2>Learn Smarter with AI-Powered Tutoring</h2>
+      <p>Personalized learning experiences guided by intelligent virtual mentors.</p>
+      <a href="#join" class="cta">Get Started</a>
+    </section>
+
+    <section id="about">
+      <article>
+        <h3>Why AI Tutors?</h3>
+        <p>AI Tutors adapts to your learning style, pace, and goals. Whether you’re mastering coding, calculus, or creative writing, our platform provides real-time feedback and customized lessons.</p>
+      </article>
+    </section>
+
+    <section id="features" class="cards">
+      <article class="card">
+        <h4>Personalized Lessons</h4>
+        <p>Adaptive AI that evolves with your progress.</p>
+      </article>
+      <article class="card">
+        <h4>24/7 Access</h4>
+        <p>Learn anytime, anywhere with your AI mentor.</p>
+      </article>
+      <article class="card">
+        <h4>Progress Tracking</h4>
+        <p>Visualize your learning path and milestones.</p>
+      </article>
+    </section>
+
+    <section id="join">
+      <h3>Join AI Tutors Today</h3>
+      <form aria-label="Join AI Tutors Form">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <fieldset>
+          <legend>Learning Interests</legend>
+          <label><input type="checkbox" name="interests" value="ai" /> Artificial Intelligence</label>
+          <label><input type="checkbox" name="interests" value="math" /> Mathematics</label>
+          <label><input type="checkbox" name="interests" value="coding" /> Coding</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Plan Type</legend>
+          <label><input type="radio" name="plan" value="basic" required /> Basic</label>
+          <label><input type="radio" name="plan" value="pro" /> Pro</label>
+        </fieldset>
+
+        <label for="focus">Main Learning Goal</label>
+        <select id="focus" name="focus">
+          <option>Improve Grades</option>
+          <option>Learn a New Skill</option>
+          <option>Career Advancement</option>
+        </select>
+
+        <label for="message">Tell Us More</label>
+        <textarea id="message" name="message" rows="4" placeholder="Your goals..."></textarea>
+
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 AI Tutors — Empowering Learners Everywhere</p>
+  </footer>
+</body>
+</html>
